@@ -20,5 +20,13 @@
 * service jenkins status
 * cat /var/lib/jenkins/secrets/initialAdminPassword
 
+==================================================================
+# Integrate GitHub with Jenkins
+* Install Git on Jenkins Instance 
+* Install Github plugin on Jenkins GUI 
+* Configure Git on Jenkins GUI
+===============================================================
+
+
 
 
