@@ -23,8 +23,12 @@
 ==================================================================
 # Integrate GitHub with Jenkins
 * Install Git on Jenkins Instance 
+                _ yum install git _
 * Install Github plugin on Jenkins GUI 
+                _ go to manage-jenkins and manage-plugins, find github plugin and install them_
 * Configure Git on Jenkins GUI
+                _go to manage-jenkins_global tool cofiguration
+
 ===============================================================
 
 
